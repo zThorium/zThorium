@@ -1,31 +1,31 @@
 {
   "username": "zThorium",
-  "generated_at": "2026-11-28T11:47:16Z",
+  "generated_at": "2026-11-29T11:57:45Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 1730,
-  "active_days": 155,
-  "avg_per_active_day": 11.2,
+  "total_contributions": 1904,
+  "active_days": 153,
+  "avg_per_active_day": 12.4,
   "current_streak": {
-    "length": 21,
+    "length": 22,
     "start": "2026-11-08",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "longest_streak": {
-    "length": 21,
+    "length": 22,
     "start": "2026-11-08",
-    "end": "2026-11-28"
+    "end": "2026-11-29"
   },
   "best_day": {
-    "date": "2026-11-06",
-    "count": 97
+    "date": "2026-11-28",
+    "count": 203
   },
   "monthly": [
     {
       "month": "2025-11",
-      "total": 6
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 684
+      "total": 864
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 1
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 4
-    },
-    {
-      "date": "2025-11-29",
-      "count": 1
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 59
+      "count": 203
+    },
+    {
+      "date": "2026-11-29",
+      "count": 36
     }
   ]
 }
